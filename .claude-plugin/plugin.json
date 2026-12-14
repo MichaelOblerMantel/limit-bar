@@ -1,0 +1,1 @@
+{ "name": "limit-bar", "version": "0.1.0", "description": "Balken über dem Prompt mit 5-Stunden- und Wochenlimit", "types": "./types/index.d.ts" }
